@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_subscriptions
+    description: "Limpieza inicial de los datos de suscripciones"
+    columns:
+      - name: subscription_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_arr_changes
+    description: "Modelo final con categorías de cambio de ARR por cuenta"
+    columns:
+      - name: account_id
+        tests:
+          - not_null
+      - name: month_date
+        tests:
+          - not_null
+      - name: change_category
+        tests:
+          - accepted_values:
+              values: ['New', 'No-change', 'Upgrade', 'Downgrade', 'Churn', 'Reactivation']

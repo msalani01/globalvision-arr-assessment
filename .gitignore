@@ -1,0 +1,17 @@
+# Secretos (FUNDAMENTAL)
+.env
+profiles.yml
+
+# Python & Entornos
+venv/
+__pycache__/
+*.pyc
+
+# Basura de dbt
+**/target/
+**/logs/
+
+# Archivos personales/temporales
+*.docx
+subs.sql
+codigo recuperacion dbt.docx

@@ -1,0 +1,11 @@
+# dbt dependencies
+dbt-postgres
+
+# Data processing and DB connection
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# Visualization
+matplotlib
