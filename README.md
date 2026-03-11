@@ -21,7 +21,7 @@ The data pipeline follows a modular Medallion-style architecture to ensure scala
 The project includes 5 automated dbt tests to guarantee the reliability of the business metrics:
 * **Uniqueness & Non-nullability**: Verified for all subscription primary keys.
 * **Accepted Values**: Validation for all revenue change categories.
-* **Logical Filtering**: The model automatically identifies and excludes corrupted records, such as subscriptions with end dates preceding start dates (e.g., record ending in `5f9ak8`). You can find them in /test
+* **Logical Filtering**: The model automatically identifies and excludes corrupted records, such as subscriptions with end dates preceding start dates (e.g., record ending in `5f9ak8`). You can find them in schema.yml
 
 ##  Business Assessment Results
 
