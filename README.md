@@ -1,6 +1,8 @@
 # GlobalVision ARR Analytics Challenge
 To set up the environment, run pip install -r requirements.txt.
 This project provides a comprehensive data pipeline to analyze the **Annual Recurring Revenue (ARR)** evolution for GlobalVision. The solution leverages **dbt Core** for data transformation within a PostgreSQL environment and **Python** for sequential data visualization.
+You can watch the 5-minute technical walkthrough of this solution here:
+[**Watch the Video Presentation**](https://drive.google.com/file/d/1T23c2PagL4vxwQSKjcv1rjTxiDgtGWZk/view?usp=sharing)
 
 ## Project Architecture
 
